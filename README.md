@@ -22,7 +22,7 @@
   * Cumulative GPA: **3.6 / 4.5** (Percentage Score: 91/100)
 
 ### 🎓 Research Experience
-* **Computational Energy Materials Laboratory**, Yonsei University `2026.09 ~ Present`
+* **Computational Energy Materials Laboratory**, Yonsei University `2026.09 ~ 2026.12`
 * Conducting first principles calculations and ab initio molecular dynamics simulations using VASP
 * Studying machine learning assisted materials discovery methods
 
